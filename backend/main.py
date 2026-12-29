@@ -1,7 +1,6 @@
 import requests
 
 
-GITHUB_TOKEN = ""
 
 owner = "arihantVIT"
 repo = "Spaceship-Titanic-Kaggle-Competition"
@@ -16,7 +15,7 @@ params = {
 
 headers ={
     "Accept": "application/vnd.github+json",
-    "Authorization": f"Bearer {GITHUB_TOKEN}",
+    #"Authorization": f"Bearer {GITHUB_TOKEN}",
 }
 
 response = requests.get(
